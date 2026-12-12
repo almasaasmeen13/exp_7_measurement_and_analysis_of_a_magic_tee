@@ -65,9 +65,10 @@ A magic tee is normally characterised by two quantities:
    | Meter switch | Cathode voltage position |
 3. Measure the values from the VSWR meter for E-Arm and H-Arm as input port.
 
-## Observation (Measurement of isolation between E and H arms)
+## Observation (Measurement of isolation between E and H arms):
+<img width="1600" height="1400" alt="image" src="https://github.com/user-attachments/assets/e2ad1926-881a-496b-b2b1-738310ba585b" />
 
-*(Include your own table relevant to the experiment.)*
+
 
 ## Precautions
 
@@ -76,5 +77,5 @@ A magic tee is normally characterised by two quantities:
 * Take the observations carefully.
 
 ## Conclusion
+The Magic Tee was studied successfully and its working principle was understood. It combines the properties of E-plane and H-plane tees and provides isolation between the two input arms. The experiment demonstrates the use of Magic Tee as a microwave power divider/combiner and for signal isolation and impedance matching in microwave systems.
 
-*(Write your own.)*
